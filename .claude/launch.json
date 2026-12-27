@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pms",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "server.js"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "pms-scratch",
+      "url": "http://localhost:3100",
+      "port": 3100
+    }
+  ]
+}

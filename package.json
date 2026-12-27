@@ -1,0 +1,15 @@
+{
+  "name": "construction-pms",
+  "version": "1.0.0",
+  "description": "Construction project management dashboard: schedule & prerequisites, work orders, workforce, inventory, purchasing, vendors, architectural drawings and admin.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node server.js --reset",
+    "logins": "node server.js --new-logins"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
